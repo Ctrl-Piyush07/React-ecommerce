@@ -1,0 +1,19 @@
+body {
+  overflow-x: hidden;
+  background-color: #f1f3f6;
+}
+
+.undoButton {
+  margin-left: 10px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.undoButton:hover {
+  background-color: #125ea5;
+}
